@@ -1,0 +1,35 @@
+body {
+    background-color: cornflowerblue;
+}
+
+.header-border {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    font-size: 48px;
+    font-weight: 800;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container {
+    border: 5px solid red;
+}
+
+.photo-border {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    border-radius: 10px;
+    padding: 1% 0 1% 0;
+}
+
+img {
+    width: 90%;
+    border-radius: 10px;
+}
